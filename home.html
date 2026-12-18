@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <link rel="stylesheet" href="style.css">
+    <title>Kalakaro Ki Duniya - Booking</title>
+
+</head>
+<body>
+    <div class="main" id="top">
+        <div class="navbar">
+            <div class="icon">
+                <h2 class="logo">Kalakaro Ki Duniya</h2> 
+            </div>
+             <div class="menu">
+        <ul>
+            <li> <a href="#top" >HOME</a></li>
+            
+            <li> <a href="#booking" >BOOKING</a></li>
+            <li> <a href="#mine" >MY BOOKINGS</a></li>
+            
+        </ul>
+    </div>
+    <div class="user-box">
+        <span>Hello, <strong id="userName"></strong></span>
+        <button type="button" class="logout-btn" id="logoutBtn">Logout</button>
+    </div>
+        </div>
+        <div class="content">
+            <h1>Wedding   <br><span>Birthday</span><br>Parties</h1>
+            <p>Kalakaro Ki Duniya is your ultimate destination for professional DJ, decoration and event services,<br> making every celebration memorable with energetic music and powerful sound.<br> We provide DJ services for weddings, birthday parties, DJ nights,<br> Navratri, Kirtan, Ramayan, and live events. Our mission is to deliver high-quality sound,<br> exciting music, and unforgettable entertainment for every occasion.</p>
+
+            <button class="cn"><a href="#booking">BOOK NOW</a></button>
+                    </div>
+    </div>
+    <section class="booking" id="booking">
+        <div class="section-title">
+            <h2>Book Your Event</h2>
+            <p class="bk-sub">Choose your city, find a DJ / Decoration / Event Organizer and book directly.</p>
+        </div>
+
+        <div class="bk-filters">
+            <select id="bkCity" aria-label="City"></select>
+            <input id="bkSearch" type="search" placeholder="Search by name" aria-label="Search by name">
+            <select id="bkSort" aria-label="Sort">
+                <option value="rating">Best rated first</option>
+                <option value="low">Lowest price first</option>
+                <option value="high">Highest price first</option>
+            </select>
+        </div>
+        <div class="bk-tabs" id="bkTabs" role="tablist"></div>
+
+        <p class="bk-count" id="bkCount"></p>
+        <div class="bk-grid" id="bkGrid"></div>
+
+        <div class="bk-mine">
+            <h3 id="mine">My Bookings</h3>
+            <p class="mine-count" id="mineCount"></p>
+            <div id="bkMine"></div>
+        </div>
+    </section>
+
+    <div class="bk-modal" id="bkModal" aria-hidden="true">
+        <div class="bk-dialog" role="dialog" aria-labelledby="bkTitle">
+            <button type="button" class="bk-close" id="bkClose" aria-label="Close">&times;</button>
+            <h3 id="bkTitle">Booking</h3>
+            <p class="bk-meta" id="bkMeta"></p>
+            <div class="bk-fields" id="bkFields">
+                <label>Your name<input id="fName" type="text" autocomplete="name"></label>
+                <label>Mobile number<input id="fPhone" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel"></label>
+                <label>Event date<input id="fDate" type="date"></label>
+                <label>Event type
+                    <select id="fType">
+                        <option>Wedding</option><option>Birthday</option><option>Anniversary</option>
+                        <option>Navratri / Kirtan</option><option>Party</option><option>Other</option>
+                    </select>
+                </label>
+                <label>Venue / address<input id="fPlace" type="text"></label>
+                <label>Anything else to tell us?<textarea id="fNote" rows="2"></textarea></label>
+                <p class="bk-err" id="bkErr" role="alert"></p>
+                <button type="button" class="bk-submit" id="bkSubmit">Confirm booking</button>
+            </div>
+            <div class="bk-done" id="bkDone" hidden>
+                <h4>Booking done!</h4>
+                <p id="bkDoneText"></p>
+                <a class="bk-submit" id="bkWa" target="_blank" rel="noopener">Send on WhatsApp</a>
+            </div>
+        </div>
+    </div>
+
+    <section class="our-programmes">
+        <div class="section-title">
+            <h2>Popular Programmes</h2>
+        </div>
+        <div class="menu-grid">
+            <div class="card">
+                <img src="1.png" alt="program-1">
+                <h3>Wedding</h3>
+                <p>wonderfull wedding program</p>
+            </div>
+            <div class="card">
+                <img src="2.jpg" alt="program-2">
+                <h3>annuversary</h3>
+                <p>wonderful annuversary program </p>
+            </div>
+            <div class="card">
+                <img src="2.jpg" alt="program-3">
+                <h3>birthday</h3>
+                <p>wonderfull birthday party </p>
+            </div>
+             <div class="card">
+                <img src="2.jpg" alt="program-3">
+                <h3>party</h3>
+                <p>wonderfull  party </p>
+            </div>
+        </div>
+    </section>
+    <section class="about">
+        <div class="about-image"><img src="3.png" alt="about image ">
+        </div>
+        <div class="about-content">
+            <span>About Us</span>
+            <h2>Playing perfect dj since 2022</h2>
+            <p>we carefully select the product accourding to the your requirements </p>
+            <div class="features">
+                
+            
+        <div class="feature">Ahuja company speakers</div>
+         <div class="feature"> studio master company amplifire</div>
+          <div class="feature">Branded company audio mixtures</div>
+        </div>
+        </div>
+    </section>
+    <section class="testimonials">
+        <div class="section-title">
+            <h2>Customer Reviews</h2>
+        </div>
+        <div class="testimonial-grid">
+            <div class="review">
+                <img src="4.jpg" alt="user1">
+                <p>Best dj setup in town. Amazing sound Quality and service</p>
+                <strong>Yogesh jaiswal</strong>
+            </div>
+            <div class="review">
+                <img src="5.jpg" alt="user2">
+                <p>high and clear sound quality </p>
+                <strong>Ashish jaiswal</strong>
+            </div>
+            <div class="review">
+                <img src="6.jpg" alt="user3">
+                <p>bass of the dj setup is amazing</p>
+                <strong>Ankit jaiswal</strong> 
+            </div>
+        </div>
+        </section>
+        <section class="cta">
+            <div class="cta-content">
+                <span>LIMITED OFFER</span>
+                <h2> Exprience premium DJ at special price. 
+                    offer valid for this weekend only.
+                </h2>
+                <p></p>
+                <a href="#booking" class="cta-btn"> Book Now  </a>
+            </div>
+        </section>
+        <footer>
+            <p>Kalakaro Ki Duniya. All The Best</p>
+        </footer>
+
+    <script src="common.js"></script>
+    <script src="auth.js"></script>
+    <script src="booking.js"></script>
+</body>
+</html>

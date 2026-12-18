@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login - Kalakaro Ki Duniya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+    <main class="login-wrap">
+        <div class="login-poster brand-panel">
+            <h1>Kalakaro Ki<br><span>Duniya</span></h1>
+            <p>DJ, Decoration and Event Organizers — the best artists of your city, all in one place.</p>
+        </div>
+
+        <section class="auth-card">
+            <h2 class="auth-brand">Kalakaro Ki Duniya</h2>
+            <p class="auth-sub">Please log in to view your bookings and book a new event.</p>
+
+            <div class="auth-tabs">
+                <button type="button" class="auth-tab active" id="tabLogin">Login</button>
+                <button type="button" class="auth-tab" id="tabSignup">New account</button>
+            </div>
+
+            <div id="authFields">
+                <label id="nameRow" class="hide">Your name<input id="aName" type="text" autocomplete="name"></label>
+                <label>Email<input id="aEmail" type="email" autocomplete="email"></label>
+                <label>Password<input id="aPass" type="password" autocomplete="current-password"></label>
+                <p class="auth-err" id="authErr" role="alert"></p>
+                <button type="button" class="auth-btn" id="authBtn">Log in</button>
+            </div>
+            <p class="auth-note">Demo: your account is saved in your browser.</p>
+            <p class="staff-link">Are you an Admin or Vendor? <a href="admin.html">Log in here</a></p>
+        </section>
+    </main>
+    <script src="common.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

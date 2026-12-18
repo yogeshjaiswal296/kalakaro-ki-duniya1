@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard - Kalakaro Ki Duniya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dash-body">
+    <header class="dash-top">
+        <h2 class="dash-brand">Kalakaro Ki Duniya</h2>
+        <div class="dash-user">
+            <span>Hello, <strong id="dName"></strong> (<span id="dRole"></span>)</span>
+            <button type="button" class="logout-btn" id="dLogout">Logout</button>
+        </div>
+    </header>
+
+    <main class="dash-wrap" id="dashRoot">
+        <section id="adminOnly" class="hide">
+            <div class="stats" id="dStats"></div>
+
+            <h3 class="dash-h">Add a new vendor</h3>
+            <div class="dash-form">
+                <label>Vendor / business name<input id="vName" type="text"></label>
+                <label>Category
+                    <select id="vCat"><option>DJ</option><option>Decoration</option><option>Event Organizer</option></select>
+                </label>
+                <label>City<input id="vCity" type="text"></label>
+                <label>Starting price (₹)<input id="vPrice" type="number" min="1" inputmode="numeric"></label>
+                <label>Vendor's WhatsApp number (10 digits)<input id="vPhone" type="tel" maxlength="10" inputmode="numeric"></label>
+                <label>Short description<input id="vInfo" type="text"></label>
+                <label>Vendor's Login ID<input id="vLogin" type="text" autocapitalize="none" autocomplete="off"></label>
+                <label>Vendor's Password<input id="vPass" type="text" autocomplete="off"></label>
+                <p class="bk-err" id="vErr" role="alert"></p>
+                <p class="ok-msg" id="vOk"></p>
+                <button type="button" class="bk-submit" id="vSubmit">Add vendor and create login</button>
+            </div>
+
+            <h3 class="dash-h">All vendors</h3>
+            <div id="vList"></div>
+        </section>
+
+        <section>
+            <h3 class="dash-h" id="bkHeading">Bookings</h3>
+            <div id="dBookings"></div>
+        </section>
+    </main>
+
+    <script src="common.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
